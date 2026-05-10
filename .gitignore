@@ -1,0 +1,33 @@
+# Output CSVs produced by abbu_to_csv.py
+*.csv
+
+# Apple Contacts backup files and related archives (may contain personal data)
+*.abbu
+*.zip
+*.abcddb
+*.abcddb-shm
+*.abcddb-wal
+
+# macOS
+.DS_Store
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Claude Code session data
+.claude/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
